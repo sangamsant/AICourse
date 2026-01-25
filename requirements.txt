@@ -35,7 +35,7 @@ dotenv==0.9.9
 durationpy==0.10
 et_xmlfile==2.0.0
 fastapi==0.122.0
-filelock==3.20.0
+filelock==3.20.3
 flatbuffers==25.9.23
 frozenlist==1.8.0
 fsspec==2025.10.0
