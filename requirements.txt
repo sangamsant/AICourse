@@ -124,7 +124,7 @@ pydantic_core==2.41.5
 pydeck==0.9.1
 Pygments==2.19.2
 PyJWT==2.10.1
-PyMuPDF==1.26.6
+PyMuPDF==1.26.7
 pyparsing==3.2.5
 pypdfium2==5.1.0
 PyPika==0.48.9
